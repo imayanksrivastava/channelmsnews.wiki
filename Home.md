@@ -1,1 +1,1 @@
-Welcome to the ChannelMSNews wiki!
+Welcome to Channel MS News
